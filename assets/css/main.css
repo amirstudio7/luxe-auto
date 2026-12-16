@@ -634,3 +634,41 @@ figure{margin:0}
 @media (min-width:901px){
   .hero h1{font-size:clamp(2.8rem,1.2rem + 4.2vw,5rem);max-width:17ch;text-wrap:balance}
 }
+
+/* ============================================================
+   PASS 3 — nav containment, one button scale, phone polish
+   ============================================================ */
+
+/* One button: same height, padding, label size and radius everywhere. */
+.btn,.btn--block{
+  height:52px;min-height:52px;padding:0 1.6rem;
+  font-size:.95rem;line-height:1;border-radius:2px;gap:.55rem
+}
+.btn svg{width:16px;height:16px}
+.hero__cta .btn,.band__actions .btn,.mobile-bar .btn,.btn--block,.form .btn{
+  height:52px;min-height:52px;padding:0 1rem;font-size:.95rem
+}
+.mobile-bar__wa{width:52px;height:52px;min-width:52px;border-radius:2px}
+
+/* Touch: no tap flash, no 300ms delay, visible press. */
+.btn,.burger,.nav a,.check,.mobile-bar__wa,.card-service{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.985)}
+
+html{-webkit-text-size-adjust:100%}
+p{text-wrap:pretty}
+.sec-head h2,.page-hero h1{text-wrap:balance}
+section[id]{scroll-margin-block-start:84px}
+
+@media (max-width:900px){
+  /* The header's blur made it the containing block for the fixed menu,
+     which collapsed the menu to 64px and let its links paint over the page.
+     Solid background, no filter: the menu is a real full-screen layer again. */
+  .header.is-solid{background:rgba(8,9,10,.95);backdrop-filter:none;-webkit-backdrop-filter:none}
+  .nav{
+    visibility:hidden;overflow-y:auto;overscroll-behavior:contain;
+    height:100dvh;width:100vw;inset-block-start:0;inset-inline-start:0
+  }
+  .nav.is-open{visibility:visible}
+  .nav a{padding-block:.85rem}
+  body:has(.nav.is-open){overflow:hidden}
+}
