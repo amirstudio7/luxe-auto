@@ -99,7 +99,7 @@ html[dir="rtl"] .logo{letter-spacing:0}
 .nav a:hover::after,.nav a[aria-current="page"]::after{transform:scaleX(1)}
 .header__actions{display:flex;align-items:center;gap:.8rem}
 .lang{
-  font-size:var(--step--1);border:1px solid var(--line-strong);border-radius:100px;
+  font-size:var(--step--1);line-height:1;border:1px solid var(--line-strong);border-radius:100px;
   padding:.42rem .8rem;display:inline-flex;align-items:center;gap:.4rem;color:var(--pearl);
   transition:border-color .3s var(--ease),color .3s var(--ease)
 }
@@ -167,7 +167,7 @@ html[dir="rtl"] .link-arrow:hover svg{transform:scaleX(-1) translateX(4px)}
 }
 .hero__meta div{display:flex;align-items:center;gap:.55rem}
 .hero__meta svg{width:15px;height:15px;color:var(--bronze);flex:none}
-.scroll-cue{position:absolute;inset-block-end:1.2rem;inset-inline-end:var(--gutter);z-index:2;display:flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:#B9B6AF}
+.scroll-cue{position:absolute;inset-block-end:4.6rem;inset-inline-end:var(--gutter);z-index:2;display:flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:#B9B6AF}
 .scroll-cue i{display:block;width:1px;height:46px;background:linear-gradient(to bottom,var(--bronze),transparent);animation:cue 2.6s var(--ease) infinite}
 @keyframes cue{0%,100%{opacity:.25;transform:scaleY(.6)}50%{opacity:1;transform:scaleY(1)}}
 
@@ -428,6 +428,7 @@ html[dir="ltr"] .ba-card figcaption span{letter-spacing:.1em;text-transform:uppe
 
 /* ---------- mobile nav ---------- */
 @media (max-width:900px){
+  .scroll-cue{display:none}
   .nav{
     position:fixed;inset:0;background:rgba(8,9,10,.97);backdrop-filter:blur(18px);
     flex-direction:column;justify-content:center;gap:1.6rem;padding:var(--gutter);
