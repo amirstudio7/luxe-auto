@@ -61,12 +61,19 @@
             io.unobserve(e.target);
           }
         });
-      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+      }, { rootMargin: '0px 0px -2% 0px', threshold: 0.05 });
       reveals.forEach(function (el) { io.observe(el); });
     } else {
       reveals.forEach(function (el) { el.classList.add('is-in'); });
     }
   }
+
+  // safety net: anything already inside the first screen reveals immediately
+  setTimeout(function () {
+    $$('[data-reveal]').forEach(function (el) {
+      if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add('is-in');
+    });
+  }, 350);
 
   /* ---------- before / after ---------- */
   $$('.ba').forEach(function (ba) {
