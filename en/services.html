@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@200;300;400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/main.css?v=3">
+<link rel="stylesheet" href="../assets/css/main.css?v=4">
 
 </head>
 <body class="">
@@ -65,29 +65,43 @@
 </main>
 <footer class="footer">
   <div class="wrap">
-    <div class="footer__grid">
-      <div class="footer__brand">
-        <a class="logo" href="../index.html"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 2.6 29.4 16 16 29.4 2.6 16Z" stroke="#C6A664" stroke-width="1.1" opacity=".85"/><path d="M12.6 10.4v11.4h7.4" stroke="#F5F3EE" stroke-width="1.9"/></svg><b>LUXE</b><span>AUTO</span></a>
-        <p>A luxury car care studio in Riyadh. By appointment, with documented standards before handover.</p>
+    <div class="footer__lead">
+      <div class="footer__intro">
+        <a class="logo" href="../index.html" aria-label="LUXE AUTO"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 2.6 29.4 16 16 29.4 2.6 16Z" stroke="#C6A664" stroke-width="1.1" opacity=".85"/><path d="M12.6 10.4v11.4h7.4" stroke="#F5F3EE" stroke-width="1.9"/></svg><b>LUXE</b><span>AUTO</span></a>
+        <h2 class="footer__title">Light doesn't lie. <em>The work reads up close.</em></h2>
+        <p class="footer__note">A luxury car care studio in Riyadh. By appointment, with documented standards before handover.</p>
       </div>
-      <div><h4>Menu</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../services.html">Services</a></li><li><a href="../work.html">Our Work</a></li><li><a href="../studio.html">Studio</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../brand.html">Brand</a></li></ul></div>
-      <div><h4>Services</h4><ul><li><a href="../services/detailing.html">Premium Car Detailing</a></li><li><a href="../services/ceramic.html">Ceramic Coating</a></li><li><a href="../services/ppf.html">Paint Protection Film (PPF)</a></li><li><a href="../services/interior.html">Interior Deep Cleaning</a></li><li><a href="../services/tint.html">Window Tinting</a></li><li><a href="../services/polishing.html">Luxury Car Polishing</a></li></ul></div>
-      <div>
+      <div class="footer__actions">
+        <a class="btn" href="../book.html"><span>Book your slot</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--ghost" href="https://wa.me/201108932566" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.6-.1a11 11 0 0 1-4.4-2.9 9.4 9.4 0 0 1-1.9-3c-.2-.6-.1-1.2.2-1.6.2-.3.4-.5.6-.7.2-.2.4-.2.6-.2h.4c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.4.5c-.1.2-.2.3 0 .6.3.5.7 1 1.2 1.4.5.4 1 .7 1.5.9.2.1.4.1.6-.1l.6-.7c.2-.2.3-.2.5-.1l1.6.8c.2.1.4.2.4.4 0 .2 0 .7-.2 1.1Z"/></svg><span>WhatsApp</span></a>
+      </div>
+    </div>
+    <div class="footer__grid">
+      <div class="footer__col">
+        <h4>Services</h4>
+        <ul><li><a href="../services/detailing.html">Premium Car Detailing</a></li><li><a href="../services/ceramic.html">Ceramic Coating</a></li><li><a href="../services/ppf.html">Paint Protection Film (PPF)</a></li><li><a href="../services/interior.html">Interior Deep Cleaning</a></li><li><a href="../services/tint.html">Window Tinting</a></li><li><a href="../services/polishing.html">Luxury Car Polishing</a></li></ul>
+      </div>
+      <div class="footer__col">
+        <h4>Menu</h4>
+        <ul><li><a href="../index.html">Home</a></li><li><a href="../services.html">Services</a></li><li><a href="../work.html">Our Work</a></li><li><a href="../studio.html">Studio</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../brand.html">Brand</a></li></ul>
+      </div>
+      <div class="footer__col footer__col--contact">
         <h4>Contact</h4>
-        <ul>
-          <li><a href="https://wa.me/201108932566" target="_blank" rel="noopener">WhatsApp</a></li>
-          <li>Riyadh, Saudi Arabia</li>
+        <ul class="footer__contact">
+          <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.6-.1a11 11 0 0 1-4.4-2.9 9.4 9.4 0 0 1-1.9-3c-.2-.6-.1-1.2.2-1.6.2-.3.4-.5.6-.7.2-.2.4-.2.6-.2h.4c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.4.5c-.1.2-.2.3 0 .6.3.5.7 1 1.2 1.4.5.4 1 .7 1.5.9.2.1.4.1.6-.1l.6-.7c.2-.2.3-.2.5-.1l1.6.8c.2.1.4.2.4.4 0 .2 0 .7-.2 1.1Z"/></svg><a href="https://wa.me/201108932566" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Riyadh, Saudi Arabia</span></li>
         </ul>
-        <h4 class="mt-2">Opening hours</h4>
+        <h4 class="footer__sub">Opening hours</h4>
         <div class="hours"><div><span>Saturday – Thursday</span><span>9:00 AM – 9:00 PM</span></div><div><span>Friday</span><span>Closed</span></div></div>
       </div>
     </div>
     <div class="footer__bottom">
       <span>© <span data-year>2026</span> LUXE AUTO · All rights reserved</span>
-      <span><a href="../privacy.html">Privacy</a></span>
-      <span>Design and build: <a href="https://wa.me/201108932566" target="_blank" rel="noopener">Amir Studio</a></span>
+      <nav class="footer__legal" aria-label="Legal"><a href="../privacy.html">Privacy</a><a href="../services.html">العربية</a></nav>
+      <span class="footer__credit">Design and build: <a href="https://wa.me/201108932566" target="_blank" rel="noopener">Amir Studio</a></span>
     </div>
   </div>
+  <div class="footer__mark" aria-hidden="true">LUXE AUTO</div>
 </footer>
 <div class="mobile-bar"><a class="btn" href="../book.html"><span>Book a slot</span></a><a class="mobile-bar__wa" href="https://wa.me/201108932566" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.6-.1a11 11 0 0 1-4.4-2.9 9.4 9.4 0 0 1-1.9-3c-.2-.6-.1-1.2.2-1.6.2-.3.4-.5.6-.7.2-.2.4-.2.6-.2h.4c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.4.5c-.1.2-.2.3 0 .6.3.5.7 1 1.2 1.4.5.4 1 .7 1.5.9.2.1.4.1.6-.1l.6-.7c.2-.2.3-.2.5-.1l1.6.8c.2.1.4.2.4.4 0 .2 0 .7-.2 1.1Z"/></svg></a></div>
 <a class="wa-float" href="https://wa.me/201108932566" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.6-.1a11 11 0 0 1-4.4-2.9 9.4 9.4 0 0 1-1.9-3c-.2-.6-.1-1.2.2-1.6.2-.3.4-.5.6-.7.2-.2.4-.2.6-.2h.4c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.4.5c-.1.2-.2.3 0 .6.3.5.7 1 1.2 1.4.5.4 1 .7 1.5.9.2.1.4.1.6-.1l.6-.7c.2-.2.3-.2.5-.1l1.6.8c.2.1.4.2.4.4 0 .2 0 .7-.2 1.1Z"/></svg></a>
