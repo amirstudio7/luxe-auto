@@ -137,6 +137,8 @@ html[dir="rtl"] .btn{letter-spacing:0}
 .link-arrow svg{width:15px;height:15px;transition:transform .4s var(--ease)}
 .link-arrow:hover svg{transform:translateX(4px)}
 html[dir="rtl"] .link-arrow svg{transform:scaleX(-1)}
+html[dir="rtl"] .btn svg{transform:scaleX(-1)}
+html[dir="rtl"] .btn:hover svg{transform:scaleX(-1) translateX(-3px)}
 html[dir="rtl"] .link-arrow:hover svg{transform:scaleX(-1) translateX(4px)}
 
 /* ---------- hero ---------- */
@@ -243,9 +245,10 @@ html[dir="rtl"] .ba__after{clip-path:inset(0 var(--pos,50%) 0 0)}
 }
 .ba__tag--before{inset-block-start:.8rem;inset-inline-start:.8rem}
 .ba__tag--after{inset-block-start:.8rem;inset-inline-end:.8rem;color:var(--bronze-soft);border-color:rgba(198,166,100,.45)}
-.ba-card figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding-block-start:.9rem}
-.ba-card figcaption strong{font-family:var(--font-display);font-weight:500;font-size:var(--step-0)}
-.ba-card figcaption span{font-size:.72rem;color:var(--muted-2);letter-spacing:.1em;text-transform:uppercase}
+.ba-card figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.3rem 1rem;padding-block-start:.9rem}
+.ba-card figcaption strong{font-family:var(--font-display);font-weight:500;font-size:var(--step-0);order:1}
+.ba-card figcaption span{font-size:.72rem;color:var(--muted-2);order:2}
+html[dir="ltr"] .ba-card figcaption span{letter-spacing:.1em;text-transform:uppercase}
 .grid-ba{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.5vw,2rem)}
 @media (max-width:900px){.grid-ba{grid-template-columns:1fr}}
 .demo-note{
