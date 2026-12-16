@@ -613,3 +613,5 @@ html[dir="ltr"] .ba-card figcaption span{letter-spacing:.1em;text-transform:uppe
 figure{margin:0}
 .split__media{margin:0}
 .gallery figure{margin:0}
+
+@media (max-width:900px){.wa-float{display:none !important}}
