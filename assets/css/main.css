@@ -712,6 +712,14 @@ section[id]{scroll-margin-block-start:84px}
   border-radius:var(--r-lg);overflow:hidden
 }
 
+/* booking service cards are <label class="check"> inside .field: keep the row
+   layout and stop the generic field rules from stretching the checkbox */
+.field .check{display:flex}
+.field .check input{
+  width:17px;height:17px;min-height:0;flex:none;padding:0;
+  background:none;border:0;border-radius:4px;accent-color:var(--bronze)
+}
+
 /* pills stay pills */
 .lang,.filter,.crumbs{border-radius:var(--r-pill)}
 
@@ -747,6 +755,9 @@ section[id]{scroll-margin-block-start:84px}
   }
   .nav a::after{display:none}
   .nav a:hover,.nav a[aria-current="page"]{background:rgba(245,243,238,.07)}
+
+  .mobile-bar{transition:transform .45s var(--ease),opacity .3s var(--ease)}
+  body:has(.nav.is-open) .mobile-bar{opacity:0;transform:translateY(130%);pointer-events:none}
 }
 
 /* ---------- footer (rebuilt) ---------- */
@@ -801,14 +812,14 @@ section[id]{scroll-margin-block-start:84px}
 .footer__mark{
   margin-block-start:.4rem;padding-block-end:.3rem;
   font-family:var(--font-display);font-weight:600;
-  font-size:clamp(3rem,13.5vw,9.5rem);line-height:.8;text-align:center;
+  font-size:clamp(3rem,13.5vw,9.5rem);line-height:1.06;text-align:center;
   color:transparent;-webkit-text-stroke:1px rgba(245,243,238,.09);
   white-space:nowrap;user-select:none;pointer-events:none
 }
 @media (max-width:900px){
   .footer__lead{grid-template-columns:1fr;align-items:start}
-  .footer__actions{justify-content:flex-start}
-  .footer__actions .btn{flex:1 1 100%;min-width:0}
+  .footer__actions{display:grid;grid-template-columns:1fr 1fr;justify-content:stretch}
+  .footer__actions .btn{min-width:0;width:100%}
   .footer__grid{grid-template-columns:1fr 1fr;gap:1.6rem 1.2rem}
   .footer__col--contact{grid-column:1/-1}
   .footer__bottom{flex-direction:column;align-items:flex-start;gap:.5rem}
