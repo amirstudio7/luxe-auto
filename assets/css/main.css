@@ -825,3 +825,5 @@ section[id]{scroll-margin-block-start:84px}
   .footer__bottom{flex-direction:column;align-items:flex-start;gap:.5rem}
   .footer__mark{font-size:clamp(2.4rem,14.5vw,4.2rem);-webkit-text-stroke-width:1px}
 }
+.by-amirx{color:var(--muted);text-decoration:none;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.by-amirx:hover{color:var(--bronze);border-bottom-color:currentColor}
